@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iron House Gym</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header><a class="logo" href="#top">IRON/HOUSE</a><a class="btn" href="#join">Free trial</a></header>
+<main id="top">
+<section class="hero">
+  <h1><span>SHOW UP.</span><span>GET STRONG.</span></h1>
+  <div class="window"><img src="images/hero.jpg" alt="Athlete preparing for a deadlift"></div>
+  <p>Strength, cardio and group training. Your first day with us is free.</p>
+  <a class="btn" href="#join">Book your free day</a>
+</section>
+<section><h2>Choose your training</h2><article class="stack" style="--i:0;--c:#b4482a"><div><h3>Strength</h3><p>Squat, bench and deadlift. Good form first, heavier weight later.</p><a class="btn" href="#join">Try Strength</a></div><img src="images/hero.jpg" alt="Strength training"></article><article class="stack" style="--i:1;--c:#161412"><div><h3>Cardio</h3><p>Treadmill sessions to build your stamina.</p><a class="btn" href="#join">Try Cardio</a></div><img src="images/cardio.jpg" alt="Cardio training"></article><article class="stack" style="--i:2;--c:#d9702f"><div><h3>HIIT</h3><p>Short, fast rounds on the battle ropes.</p><a class="btn" href="#join">Try HIIT</a></div><img src="images/hiit.jpg" alt="HIIT training"></article><article class="stack" style="--i:3;--c:#5d6b45"><div><h3>Group</h3><p>Coach-led kettlebell classes.</p><a class="btn" href="#join">Try Group</a></div><img src="images/group.jpg" alt="Group training"></article></section>
+<section>
+  <h2>Your first day</h2>
+  <ol class="steps"><li><h3>Book</h3><p>Send your name and preferred time.</p></li><li><h3>Meet</h3><p>Tell the coach your goal and any injuries.</p></li><li><h3>Train</h3><p>Try a guided workout at your level.</p></li></ol>
+</section>
+<section class="coach">
+  <img src="images/coach.jpg" alt="Coach with arms crossed" loading="lazy">
+  <div><h2>Meet your coach</h2><p class="ph">Coach name</p> <p class="ph">Experience</p><p>On day one, we learn your goal and build a plan around it.</p></div>
+</section>
+<section><h2>Look around the gym</h2><div class="strips"><button class="strip on" style="background-image:url(images/floor.jpg)" aria-label="Weights"><span>Weights</span></button><button class="strip" style="background-image:url(images/reception.jpg)" aria-label="Lockers"><span>Lockers</span></button><button class="strip" style="background-image:url(images/outside.jpg)" aria-label="Entrance"><span>Entrance</span></button></div></section>
+<section class="bmi">
+  <h2>Check your BMI</h2>
+  <label>Height <output id="hv">170</output> cm<input id="h" type="range" min="130" max="210" value="170"></label>
+  <label>Weight <output id="wv">70</output> kg<input id="w" type="range" min="35" max="160" value="70"></label>
+  <p id="result" aria-live="polite"></p>
+  <small>A rough guide for adults (18+). It does not tell muscle and fat apart.</small>
+</section>
+<section id="join">
+  <h2>Your first day is free</h2>
+  <form id="form">
+    <input name="name" placeholder="Your name" aria-label="Name" required>
+    <input name="phone" type="tel" placeholder="Mobile number" aria-label="Mobile number" pattern="[0-9+ ]{10,15}" required>
+    <select name="time" aria-label="Time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+</main>
+<footer><b>IRON/HOUSE</b><p>Fees, address, timings: <span class="ph">add here</span></p></footer>
+<script src="script.js?v=2"></script>
+</body>
+</html>
